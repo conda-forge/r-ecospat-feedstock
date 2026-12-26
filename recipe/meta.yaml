@@ -3,7 +3,7 @@
 
 package:
   name: r-ecospat
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1b53d6bdd27e78b352049b43284655a3db3af638db8409e94a18bb4b40d4f0e7
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
